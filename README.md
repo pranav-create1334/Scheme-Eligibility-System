@@ -4,8 +4,7 @@ This project aims to build a system that helps citizens identify their eligibili
 
 The platform will reduce manual effort, improve awareness, and provide a centralized solution for accessing multiple schemes.
 
-🎯 Problem Statement
-
+🎯Problem Statement 
 Many eligible citizens fail to benefit from government schemes due to:
 
 Lack of awareness
@@ -23,14 +22,13 @@ Assist in the application process (future scope)
 
 🚧 Project is in initial development phase
 
-Completed:
+Completed: 
 
 Project idea & planning
 Technology stack selection
 Basic Spring Boot project setup
 
 In Progress:
-
 Designing system architecture
 Defining database schema
 Creating core eligibility logic
