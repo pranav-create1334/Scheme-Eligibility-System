@@ -4,7 +4,7 @@ This project aims to build a system that helps citizens identify their eligibili
 
 The platform will reduce manual effort, improve awareness, and provide a centralized solution for accessing multiple schemes.
 
-🎯Problem Statement 
+🎯Problem Statement
 Many eligible citizens fail to benefit from government schemes due to:
 
 Lack of awareness
@@ -18,7 +18,7 @@ Analyze user details (income, age, category, etc.)
 Match them with applicable government schemes
 Provide eligibility results
 Assist in the application process (future scope)
-⚙️ Current Status
+⚙️ Current Status : 
 
 🚧 Project is in initial development phase
 
